@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1007990337011",
+    "project_id": "arma-tu-parche",
+    "storage_bucket": "arma-tu-parche.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007990337011:android:53fbf83a04c5b65126f686",
+        "android_client_info": {
+          "package_name": "com.exanaidnet.armatuparceh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1007990337011-89ejiuic9ljq88vbq68cgbcuv1ro8rud.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.exanaidnet.armatuparceh",
+            "certificate_hash": "1ba7235ad9e3c2fe69b90298f9dc9544d6f2329a"
+          }
+        },
+        {
+          "client_id": "1007990337011-s8ijdvvb640rc7a41j01o0brsnr5jlh9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXzwsTSPdAQt-giqGeC5CwGhRJaSXzNpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1007990337011-s8ijdvvb640rc7a41j01o0brsnr5jlh9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
